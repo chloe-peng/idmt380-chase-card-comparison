@@ -146,13 +146,13 @@
       case "Enter": case " ": e.preventDefault(); choose(active); break;
       case "Escape": e.preventDefault(); closeList(true); break;
       case "Tab": closeList(false); break;
-      default: // type-ahead on the part after "Chase "
+      default: // type-ahead on the part after "Fernwick "
         if (e.key.length === 1) {
           var k = e.key.toLowerCase();
           var hit = options.findIndex(function (o, i) {
-            return i > active && o.textContent.replace(/^Chase\s+/, "").toLowerCase().indexOf(k) === 0;
+            return i > active && o.textContent.replace(/^Fernwick\s+/, "").toLowerCase().indexOf(k) === 0;
           });
-          if (hit === -1) hit = options.findIndex(function (o) { return o.textContent.replace(/^Chase\s+/, "").toLowerCase().indexOf(k) === 0; });
+          if (hit === -1) hit = options.findIndex(function (o) { return o.textContent.replace(/^Fernwick\s+/, "").toLowerCase().indexOf(k) === 0; });
           if (hit !== -1) setActive(hit);
         }
     }

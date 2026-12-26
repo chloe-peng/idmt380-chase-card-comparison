@@ -10,8 +10,8 @@
 
   var PAGES = ["index.html", "status.html", "priorities.html", "shortlist.html", "compare.html", "best-fit.html"];
   var STEPS = ["Status", "Priorities", "Shortlist", "Compare", "Best Fit"];
-  var PROGRESS_KEY = "cardmatch:progress:v1";
-  var PICK_KEY = "cardmatch:compare:v1"; // { top3: [ids], removed: [ids] } from Step 4
+  var PROGRESS_KEY = "cardmatch:progress:v2";
+  var PICK_KEY = "cardmatch:compare:v2"; // { top3: [ids], removed: [ids] } from Step 4
 
   var data = window.CM_DATA;
   var S = CardMatchScoring.create(data.cards, data.scoring);
@@ -110,7 +110,7 @@
   }
 
   // ---- card art (shared by Shortlist, Compare, Best Fit) ----
-  // Uses card.image from cards.json if set (e.g. "img/cards/slate.png"); otherwise a
+  // Uses card.image from cards.json if set (e.g. "img/cards/clear.png"); otherwise a
   // CSS-generated card in the card's art colors. A broken image falls back to the CSS card.
   function esc(s) { return String(s).replace(/[&<>"]/g, function (ch) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[ch]; }); }
   function cardArt(card, extraClass) {

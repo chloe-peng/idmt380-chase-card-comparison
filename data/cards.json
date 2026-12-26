@@ -1,20 +1,20 @@
 {
   "meta": {
     "asOf": "2026-11-23",
-    "source": "creditcards.chase.com product pages",
+    "source": "Sample data for a fictional bank",
     "pointValueCents": 1,
-    "note": "Student concept prototype. Offers and APRs change often; confirm before presenting. Fields listed in needsCheck could not be confirmed on the product page. Foreign transaction fees (3%) for Freedom Unlimited, Freedom Flex and Slate confirmed by Chloe 2026-11-23.",
-    "pointValueNote": "Ultimate Rewards points = 1 cent each for cash back. Scoring uses the base 1 cent for every card; Points Boost values are shown as context only, not used in scoring."
+    "note": "Student concept prototype. Fernwick Bank and its cards are fictional.",
+    "pointValueNote": "Fernwick points = 1 cent each for cash back. Scoring uses the base 1 cent for every card; bonus-value values are shown as context only, not used in scoring."
   },
   "cards": [
     {
-      "id": "freedom-rise",
-      "name": "Chase Freedom Rise",
-      "family": "Freedom",
+      "id": "meadow-start",
+      "name": "Fernwick Meadow Start",
+      "family": "Meadow",
       "tagline": "A simple starter card for building credit.",
       "bestFor": "New to credit and students",
       "annualFee": 0,
-      "rewardType": "cash back (earned as Ultimate Rewards points)",
+      "rewardType": "cash back (earned as Fernwick points)",
       "earn": {
         "dining": {
           "value": 1.5,
@@ -44,15 +44,14 @@
       "creditLevel": "new",
       "perks": [
         "Designed for people new to credit",
-        "Having $250+ in a Chase account improves approval odds",
+        "Having $250+ in a Fernwick account improves approval odds",
         "Cash back never expires while the account is open"
       ],
       "art": {
-        "base": "#5FA8D3",
-        "accent": "#CDE7F5"
+        "base": "#6E9B6B",
+        "accent": "#CFE3C4"
       },
-      "image": "img/cards/freedom_rise_alt_card2.png",
-      "productUrl": "https://creditcards.chase.com/cash-back-credit-cards/freedom/rise",
+      "image": null,
       "needsCheck": [],
       "pointValue": {
         "baseCents": 1,
@@ -61,13 +60,13 @@
       }
     },
     {
-      "id": "freedom-unlimited",
-      "name": "Chase Freedom Unlimited",
-      "family": "Freedom",
+      "id": "meadow-plus",
+      "name": "Fernwick Meadow Plus",
+      "family": "Meadow",
       "tagline": "Everyday cash back with extra dining rewards.",
       "bestFor": "All-around cash back",
       "annualFee": 0,
-      "rewardType": "cash back (earned as Ultimate Rewards points)",
+      "rewardType": "cash back (earned as Fernwick points)",
       "earn": {
         "dining": {
           "value": 3,
@@ -79,7 +78,7 @@
         },
         "travel": {
           "value": 1.5,
-          "label": "1.5% (5% via Chase Travel)"
+          "label": "1.5% (5% via Fernwick Travel)"
         },
         "everything": {
           "value": 1.5,
@@ -101,15 +100,14 @@
       "creditLevel": "good",
       "perks": [
         "3% on dining and drugstores",
-        "5% on travel booked through Chase Travel",
+        "5% on travel booked through Fernwick Travel",
         "0% intro APR for 15 months"
       ],
       "art": {
-        "base": "#1F5FA8",
-        "accent": "#7FB2E5"
+        "base": "#3F6B4F",
+        "accent": "#9CC7A0"
       },
-      "image": "img/cards/freedom_unlimited_card_alt.png",
-      "productUrl": "https://creditcards.chase.com/cash-back-credit-cards/freedom/unlimited",
+      "image": null,
       "needsCheck": [],
       "pointValue": {
         "baseCents": 1,
@@ -118,13 +116,13 @@
       }
     },
     {
-      "id": "freedom-flex",
-      "name": "Chase Freedom Flex",
-      "family": "Freedom",
+      "id": "meadow-rotate",
+      "name": "Fernwick Meadow Rotate",
+      "family": "Meadow",
       "tagline": "Bonus cash back that rotates every quarter.",
       "bestFor": "Bonus-category cash back",
       "annualFee": 0,
-      "rewardType": "cash back (earned as Ultimate Rewards points)",
+      "rewardType": "cash back (earned as Fernwick points)",
       "earn": {
         "dining": {
           "value": 3,
@@ -136,7 +134,7 @@
         },
         "travel": {
           "value": 1,
-          "label": "1% (5% via Chase Travel)"
+          "label": "1% (5% via Fernwick Travel)"
         },
         "everything": {
           "value": 1,
@@ -167,14 +165,11 @@
         "0% intro APR for 15 months"
       ],
       "art": {
-        "base": "#0E7C86",
-        "accent": "#7FD1D6"
+        "base": "#A8641F",
+        "accent": "#F0C27B"
       },
-      "image": "img/cards/freedom_flex_card.png",
-      "productUrl": "https://creditcards.chase.com/cash-back-credit-cards/freedom/flex",
-      "needsCheck": [
-        "welcomeOffer spend requirement"
-      ],
+      "image": null,
+      "needsCheck": [],
       "pointValue": {
         "baseCents": 1,
         "boostMaxCents": null,
@@ -182,9 +177,9 @@
       }
     },
     {
-      "id": "sapphire-preferred",
-      "name": "Chase Sapphire Preferred",
-      "family": "Sapphire",
+      "id": "voyage-plus",
+      "name": "Fernwick Voyage Plus",
+      "family": "Voyage",
       "tagline": "Flexible travel rewards and useful trip benefits.",
       "bestFor": "Travel rewards",
       "annualFee": 95,
@@ -200,7 +195,7 @@
         },
         "travel": {
           "value": 2,
-          "label": "2x points (5x via Chase Travel)"
+          "label": "2x points (5x via Fernwick Travel)"
         },
         "everything": {
           "value": 1,
@@ -217,27 +212,26 @@
       "welcomeOffer": "75,000 points after $5,000 in purchases in the first 3 months",
       "creditLevel": "good-excellent",
       "perks": [
-        "$100 annual Chase Travel hotel credit",
+        "$100 annual Fernwick Travel hotel credit",
         "Trip cancellation, baggage delay and rental car coverage",
         "Transfer points to airline and hotel partners"
       ],
       "art": {
-        "base": "#14294F",
-        "accent": "#5B7BB5"
+        "base": "#6B3FA0",
+        "accent": "#C3A3E6"
       },
-      "image": "img/cards/sapphire-preferredcard2026.png",
-      "productUrl": "https://creditcards.chase.com/rewards-credit-cards/sapphire/preferred",
+      "image": null,
       "needsCheck": [],
       "pointValue": {
         "baseCents": 1,
         "boostMaxCents": 1.5,
-        "label": "1¢ per point (up to 1.5¢ with eligible Chase Travel Points Boost offers)"
+        "label": "1¢ per point (up to 1.5¢ with eligible Fernwick Travel bonus-value offers)"
       }
     },
     {
-      "id": "sapphire-reserve",
-      "name": "Chase Sapphire Reserve",
-      "family": "Sapphire",
+      "id": "voyage-elite",
+      "name": "Fernwick Voyage Elite",
+      "family": "Voyage",
       "tagline": "Premium travel perks for frequent travelers.",
       "bestFor": "Premium travel rewards",
       "annualFee": 795,
@@ -253,7 +247,7 @@
         },
         "travel": {
           "value": 4,
-          "label": "4x points (8x via Chase Travel)"
+          "label": "4x points (8x via Fernwick Travel)"
         },
         "everything": {
           "value": 1,
@@ -271,26 +265,25 @@
       "creditLevel": "good-excellent",
       "perks": [
         "$300 annual travel credit",
-        "Airport lounge access (Sapphire Lounges and Priority Pass)",
-        "$300 annual dining credit at select OpenTable restaurants"
+        "Airport lounge access (partner lounges)",
+        "$300 annual dining credit at partner restaurants"
       ],
       "art": {
-        "base": "#1A1D24",
-        "accent": "#6B7280"
+        "base": "#2B1B3D",
+        "accent": "#8A6BB0"
       },
-      "image": "img/cards/sapphire_reserve_card_Halo.png",
-      "productUrl": "https://creditcards.chase.com/rewards-credit-cards/sapphire/reserve",
+      "image": null,
       "needsCheck": [],
       "pointValue": {
         "baseCents": 1,
         "boostMaxCents": 2,
-        "label": "1¢ per point (up to 2¢ with eligible Chase Travel Points Boost offers)"
+        "label": "1¢ per point (up to 2¢ with eligible Fernwick Travel bonus-value offers)"
       }
     },
     {
-      "id": "slate",
-      "name": "Chase Slate",
-      "family": "Slate",
+      "id": "clear",
+      "name": "Fernwick Clear",
+      "family": "Clear",
       "tagline": "A long 0% intro APR to pay off big purchases.",
       "bestFor": "Paying off a big purchase or balance",
       "annualFee": 0,
@@ -332,11 +325,10 @@
         "No annual fee"
       ],
       "art": {
-        "base": "#5B6470",
-        "accent": "#B8C0CA"
+        "base": "#8C4A5E",
+        "accent": "#E3B1BF"
       },
-      "image": "img/cards/slate_dagger_card.png",
-      "productUrl": "https://creditcards.chase.com/balance-transfer-credit-cards/slate",
+      "image": null,
       "needsCheck": [],
       "pointValue": {
         "baseCents": null,
@@ -347,32 +339,32 @@
   ],
   "ownedCardOptions": [
     {
-      "id": "freedom-unlimited",
-      "label": "Chase Freedom Unlimited"
+      "id": "meadow-plus",
+      "label": "Fernwick Meadow Plus"
     },
     {
-      "id": "freedom-flex",
-      "label": "Chase Freedom Flex"
+      "id": "meadow-rotate",
+      "label": "Fernwick Meadow Rotate"
     },
     {
-      "id": "freedom-rise",
-      "label": "Chase Freedom Rise"
+      "id": "meadow-start",
+      "label": "Fernwick Meadow Start"
     },
     {
-      "id": "sapphire-preferred",
-      "label": "Chase Sapphire Preferred"
+      "id": "voyage-plus",
+      "label": "Fernwick Voyage Plus"
     },
     {
-      "id": "sapphire-reserve",
-      "label": "Chase Sapphire Reserve"
+      "id": "voyage-elite",
+      "label": "Fernwick Voyage Elite"
     },
     {
-      "id": "slate",
-      "label": "Chase Slate"
+      "id": "clear",
+      "label": "Fernwick Clear"
     },
     {
       "id": "other",
-      "label": "Another Chase card"
+      "label": "Another Fernwick card"
     }
   ]
 }

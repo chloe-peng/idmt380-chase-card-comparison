@@ -9,7 +9,7 @@
   var top = result.top3.map(function (m) { return m.card; });
   var ids = top.map(function (c) { return c.id; });
   var removed = CM.loadPick(ids).removed;
-  var short = function (c) { return c.name.replace(/^Chase /, ""); };
+  var short = function (c) { return c.name.replace(/^Fernwick /, ""); };
 
   // Pairwise rows from the engine: pair[a][b] = S.compare(a, b)
   var pair = {};
@@ -69,7 +69,7 @@
         var unconfirmed = v.unconfirmed && v.unconfirmed.a;
         return '<div class="cmp-cell" role="cell" data-col="' + c.id + '" data-row="' + r.i + '">' +
           '<span class="cmp-value"><span class="better" aria-hidden="true" title="Better for you"><svg viewBox="0 0 16 16" width="10" height="10"><path d="M3.5 8.5l3 3 6-7" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span>' +
-            '<span>' + esc(v.a) + (unconfirmed ? '<span class="cmp-unconfirmed" title="Couldn’t confirm this on chase.com">unconfirmed</span>' : "") + '</span></span>' +
+            '<span>' + esc(v.a) + (unconfirmed ? '<span class="cmp-unconfirmed" title="Placeholder detail">unconfirmed</span>' : "") + '</span></span>' +
           '<span class="sr-only" data-sr-better></span>' +
           '</div>';
       }).join("") + '</div>';
