@@ -1,5 +1,5 @@
 /* Step 5: Best Fit. Shows the card left standing on Compare, with why it matched,
-   what to know, Save my pick and Apply now. */
+   what to know, Save my pick (celebration only, nothing stored) and Apply now. */
 (function () {
   "use strict";
   var CM = window.CM;
@@ -83,9 +83,10 @@
     });
   }
 
-  // ---- Save my pick ----
+  // ---- Save my pick: celebration only (nothing is stored) ----
   var save = document.getElementById("save-pick");
   var label = save.querySelector("[data-label]");
+<<<<<<< HEAD
   var savedPickKey = "cardmatch:saved-pick:v2";
   var isSaved = false;
   try { isSaved = localStorage.getItem(savedPickKey) === pickId; } catch (e) { /* in-page only */ }
@@ -94,16 +95,14 @@
     save.classList.add("is-saved");
     save.setAttribute("aria-pressed", "true");
   }
+=======
+  var timer = null;
+>>>>>>> parent of 59fe461 (Edits)
   save.addEventListener("click", function () {
-    if (isSaved) return;
-    try { localStorage.setItem(savedPickKey, pickId); } catch (e) {
-      label.textContent = "Could not save";
-      return;
-    }
-    isSaved = true;
     label.textContent = "Saved!";
     save.classList.add("is-saved");
-    save.setAttribute("aria-pressed", "true");
+    clearTimeout(timer);
+    timer = setTimeout(function () { label.textContent = "Save my pick"; save.classList.remove("is-saved"); }, 2000);
     if (!reduce) { var r = save.getBoundingClientRect(); confetti(r.left + r.width / 2, r.top + 4, 70, 120, 220); }
   });
 
