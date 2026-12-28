@@ -1,5 +1,5 @@
 /* Step 5: Best Fit. Shows the card left standing on Compare, with why it matched,
-   what to know, Save my pick (celebration only, nothing stored) and Apply now. */
+   what to know, Save my pick and Apply now. */
 (function () {
   "use strict";
   var CM = window.CM;
@@ -14,7 +14,7 @@
 
   var match = result.top3.find(function (m) { return m.id === pickId; });
   var c = match.card;
-  var others = result.top3.filter(function (m) { return m.id !== pickId; }).map(function (m) { return m.card.name.replace(/^Fernwick /, ""); });
+  var others = result.top3.filter(function (m) { return m.id !== pickId; }).map(function (m) { return m.card.name.replace(/^Chase /, ""); });
 
   // The journey is complete: show Best Fit as done in the stepper too.
   var last = document.querySelector(".stepper__item:last-child");
@@ -62,10 +62,8 @@
         notes.map(function (n) { return '<li>' + esc(n) + '</li>'; }).join("") + '</ul></div>' +
     '</div>';
 
-  // ---- Apply now: prototype only, there is no application ----
-  document.getElementById("apply").addEventListener("click", function () {
-    document.getElementById("apply-note").textContent = "This is a concept prototype, so the flow ends here. There’s no real card to apply for.";
-  });
+  // ---- Apply now: the card's public product page, new tab ----
+  document.getElementById("apply").href = c.productUrl;
 
   // ---- light tilt + shine on the card art ----
   var wrap = document.getElementById("bf-art");
@@ -83,11 +81,10 @@
     });
   }
 
-  // ---- Save my pick: celebration only (nothing is stored) ----
+  // ---- Save my pick ----
   var save = document.getElementById("save-pick");
   var label = save.querySelector("[data-label]");
-<<<<<<< HEAD
-  var savedPickKey = "cardmatch:saved-pick:v2";
+  var savedPickKey = "cardmatch:saved-pick:v1";
   var isSaved = false;
   try { isSaved = localStorage.getItem(savedPickKey) === pickId; } catch (e) { /* in-page only */ }
   if (isSaved) {
@@ -95,14 +92,16 @@
     save.classList.add("is-saved");
     save.setAttribute("aria-pressed", "true");
   }
-=======
-  var timer = null;
->>>>>>> parent of 59fe461 (Edits)
   save.addEventListener("click", function () {
+    if (isSaved) return;
+    try { localStorage.setItem(savedPickKey, pickId); } catch (e) {
+      label.textContent = "Could not save";
+      return;
+    }
+    isSaved = true;
     label.textContent = "Saved!";
     save.classList.add("is-saved");
-    clearTimeout(timer);
-    timer = setTimeout(function () { label.textContent = "Save my pick"; save.classList.remove("is-saved"); }, 2000);
+    save.setAttribute("aria-pressed", "true");
     if (!reduce) { var r = save.getBoundingClientRect(); confetti(r.left + r.width / 2, r.top + 4, 70, 120, 220); }
   });
 
@@ -121,7 +120,7 @@
   // dist: max travel (px); aim: cone direction in degrees (-90 = straight up).
   function confetti(x, y, n, spread, dist, aim) {
     aim = aim === undefined ? -90 : aim;
-    var colors = ["#6B3FA0", "#D98BA8", "#1E9E52", "#F5B700", "#E4572E", "#B497D6"];
+    var colors = ["#0060F0", "#5FA8D3", "#1E9E52", "#F5B700", "#E4572E", "#7FB2E5"];
     var layer = document.createElement("div");
     layer.className = "confetti";
     layer.setAttribute("aria-hidden", "true");

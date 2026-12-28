@@ -7,7 +7,7 @@
  *   const S = CardMatchScoring.create(cardsJson, scoringJson);
  *   S.saveAnswers({ hasCard: "no", goal: "travel" });   // merges + persists
  *   const result = S.score(S.loadAnswers());           // { top3, ranked, removed, inPlay, notices }
- *   const rows = S.compare("meadow-plus", "voyage-plus", answers);
+ *   const rows = S.compare("freedom-unlimited", "sapphire-preferred", answers);
  */
 (function (root, factory) {
   if (typeof module === "object" && module.exports) module.exports = factory();

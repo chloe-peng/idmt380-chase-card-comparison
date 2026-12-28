@@ -9,7 +9,7 @@
   var byId = {};
   CM.cards.cards.forEach(function (c) { byId[c.id] = c; });
   var topIds = result.top3.map(function (m) { return m.id; });
-  var short = function (c) { return c.name.replace(/^Fernwick /, ""); };
+  var short = function (c) { return c.name.replace(/^Chase /, ""); };
 
   // ---- notices (e.g. travel goal + no-fee filter) ----
   var notices = document.getElementById("notices");
@@ -52,7 +52,7 @@
     if (!c.rewardType && (a.goal === "cash-back" || a.goal === "travel")) return "Doesn’t earn rewards, and rewards are your main goal.";
     if (c.creditLevel === "good-excellent" && a.goal === "build-credit") return "Usually needs good to excellent credit, so it’s not a starter card.";
     if (c.annualFee > 0 && !a.fee) return "Has a $" + c.annualFee + " annual fee, which is hard to justify without knowing your budget.";
-    if (c.creditLevel === "new" && a.hasCard === "yes") return "Built for people new to credit, and you already have a Fernwick card.";
+    if (c.creditLevel === "new" && a.hasCard === "yes") return "Built for people new to credit, and you already have a Chase card.";
     if (!a.goal && !a.spend && !a.payFull && !a.fee) return "A narrower pick. Answer a few questions in Step 2 to see if it suits you.";
     return "Matched fewer of your answers than your top 3.";
   }
